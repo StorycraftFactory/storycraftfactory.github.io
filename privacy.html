@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Политика конфиденциальности — Storycraft Factory</title>
+<meta name="description" content="Storycraft Factory — локальное приложение автора одноимённого канала. Оно использует сервисы YouTube API для работы с видео и статистикой этого канала.">
+<meta name="theme-color" content="#131626">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a href="#main" class="skip">К содержанию</a>
+<header><div class="wrap bar"><a class="brand" href="index.html"><img src="mark.svg" width="52" height="52" alt="">Storycraft Factory</a>
+<nav aria-label="Основная навигация"><a href="index.html">Приложение</a><a href="privacy.html" aria-current="page">Конфиденциальность</a><a href="terms.html">Условия</a></nav></div></header>
+<main class="document" id="main">
+<div class="pagehead"><div class="wrap"><p class="kicker">Storycraft Factory</p><h1>Политика конфиденциальности</h1>
+<p>Обновлено <time datetime="2026-12-29">29 декабря 2026 года</time></p></div></div>
+<div class="wrap text-layout"><nav class="toc" aria-label="Содержание"><strong>На этой странице</strong>
+<a href="#data">Какие данные получает приложение</a>
+<a href="#purpose">Для чего нужны разрешения</a>
+<a href="#storage">Где и как хранятся данные</a>
+<a href="#sharing">Передача данных</a>
+<a href="#revoke">Отзыв доступа и удаление</a>
+<a href="#contact">Как связаться с автором</a></nav>
+<article><p class="summary">Storycraft Factory — локальное приложение автора одноимённого канала. Оно использует сервисы YouTube API для работы с видео и статистикой этого канала.</p>
+<section id="data"><h2>Какие данные получает приложение</h2>
+<p>После входа через Google приложение получает токены OAuth и сверяет идентификатор канала. YouTube Data API v3 возвращает название и ID канала, список видео, их идентификаторы, заголовки, описания, теги, параметры видимости, даты выхода, состояние обработки и качество. При проверке передачи также могут использоваться размер и длительность файла.</p>
+<p>Для отчётов приложение читает счётчики просмотров, отметок «Нравится» и комментариев. Через YouTube Analytics API оно запрашивает сводные показатели по видео и периоду, в том числе заинтересованные просмотры, время просмотра, среднюю длительность и процент просмотра, прирост подписчиков и число отправок другим пользователям. В этих отчётах нет списка конкретных зрителей.</p></section>
+<section id="purpose"><h2>Для чего нужны разрешения</h2>
+<p>Автор разрешает чтение данных YouTube и отчётов YouTube Analytics, чтобы отслеживать состояние загрузок и сравнивать выпуски. Отдельное разрешение на управление видео позволяет загружать выбранные файлы и задавать время публикации. Оно предоставляет более широкие возможности, включая удаление видео. Приложение не использует удаление в процессе выпуска.</p>
+<p>Приложение передаёт YouTube одобренный видеофайл, его оформление и настройки публикации. Оно проверяет ответы сервиса, чтобы избежать повторных отправок и сверить расписание. Google обрабатывает данные в соответствии со своей <a href="https://policies.google.com/privacy">политикой конфиденциальности</a>.</p></section>
+<section id="storage"><h2>Где и как хранятся данные</h2>
+<p>На компьютере автора находятся исходные материалы, локальная видеотека SQLite, служебные журналы и отчёты. В них могут быть идентификаторы, ссылки, даты, сводные показатели и статусы. Краткосрочные токены доступа остаются в памяти приложения. Если автор выбирает сохранение доступа, токены обновления хранятся в диспетчере учётных данных Windows в его профиле.</p>
+<p>Локальные материалы автора хранятся, пока нужны ему для работы. Данные, полученные от YouTube, следует обновлять или удалять в сроки, установленные <a href="https://developers.google.com/youtube/terms/developer-policies">правилами YouTube API</a>. Локальными копиями и их удалением управляет автор.</p></section>
+<section id="sharing"><h2>Передача данных</h2>
+<p>Автор может использовать OpenAI Codex для выполнения команд и разбора результатов. При этом в рабочий сеанс могут передаваться названия и идентификаторы видео, служебные статусы и сводная статистика. Ключи OAuth и секрет клиента не предназначены для передачи в чат или публикации на сайте.</p>
+<p>Данные канала не продаются и не используются для рекламного профилирования. Использование и передача информации из Google API регулируются <a href="https://developers.google.com/terms/api-services-user-data-policy">политикой Google API Services User Data Policy</a>, включая требования Limited Use.</p>
+<p>На сайте нет собственных счётчиков посещений и файлов cookie. При открытии страниц на GitHub Pages хостинг может обрабатывать технические данные запросов, включая IP-адрес, согласно <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">политике GitHub</a>.</p></section>
+<section id="revoke"><h2>Отзыв доступа и удаление</h2>
+<p>Владелец может в любое время открыть <a href="https://myaccount.google.com/connections">подключения аккаунта Google</a>, выбрать Storycraft Factory и закрыть доступ. После отзыва работа приложения с данными канала потребует нового разрешения.</p>
+<p>Чтобы удалить локальные ключи, автор открывает диспетчер учётных данных Windows и удаляет записи Storycraft/YouTube для соответствующего канала. Автор отдельно удаляет локальные отчёты и данные YouTube из видеотеки. Отзыв разрешения сам по себе не удаляет видео с YouTube.</p></section>
+<section id="contact"><h2>Как связаться с автором</h2>
+<p>Если у вас есть вопрос или жалоба о работе с данными, оставьте комментарий под роликом на <a href="https://www.youtube.com/channel/UCvrGoDVhP4AlA2bdTTJzd0A">канале Storycraft Factory</a>. Укажите, что обращение касается приложения.</p>
+<p>Комментарии видны всем. Не указывайте в них личные данные, пароли и коды доступа. Не прикладывайте снимки настроек аккаунта.</p></section>
+<a class="textlink" href="index.html">← О приложении</a>
+</article></div></main>
+<footer><div class="wrap"><div class="footline"><a class="brand" href="index.html"><img src="mark.svg" width="48" height="48" alt="">Storycraft Factory</a>
+<nav aria-label="Справочные ссылки"><a href="privacy.html">Конфиденциальность</a><a href="terms.html">Условия</a><a href="privacy.html#contact">Обратная связь</a></nav></div>
+<p>Приложение использует API YouTube. При работе с ним действуют <a href="https://www.youtube.com/t/terms">Условия использования YouTube</a> и <a href="https://policies.google.com/privacy">Политика конфиденциальности Google</a>.</p>
+</div></footer>
+</body>
+</html>
